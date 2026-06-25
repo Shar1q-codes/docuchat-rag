@@ -1,5 +1,7 @@
 # DocuChat — RAG Agentic Chatbot
 
+**🔗 Live demo:** https://huggingface.co/spaces/ShariqCodes/docuchat-rag — try it in your browser, no setup.
+
 A document question-answering chatbot built in Python. It answers questions about a
 set of documents using **Retrieval-Augmented Generation (RAG)** — it retrieves the
 most relevant passages from a knowledge base and generates an answer grounded in them,
